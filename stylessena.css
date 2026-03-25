@@ -1,0 +1,251 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.parte1 {
+    background: #522566;
+    color: white;
+    text-align: center;
+    padding: 50px ;
+}
+
+.titulo {
+    font-size: 40px ;
+    font-weight: bold;
+}
+
+.texto1 {
+    margin-top: 15px ;
+}
+
+.boton {
+    border-radius: 12px;
+    font-weight: bold;
+    padding: 10px 20px;
+    color: #522566;
+    margin-top: 25px ;
+    border: none;
+    cursor: grab;
+    width: 200px ;
+}
+
+.navegador {
+    text-align: center;
+    background: white;
+    padding: 16px ;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav1 {
+    color: #522566;
+    text-decoration: none;
+    margin: 0px 10px ;
+    font-weight: bold;
+}
+
+.nav2 {
+    color: #522566;
+    text-decoration: none;
+    margin: 0px 10px ;
+    font-weight: bold;
+}
+
+.nav3 {
+    color: #522566;
+    text-decoration: none;
+    margin: 0px 10px ;
+    font-weight: bold;
+}
+
+.nav4 {
+    color: #522566;
+    text-decoration: none;
+    margin: 0px 10px ;
+    font-weight: bold;
+}
+
+.nav5 {
+    color: #522566;
+    text-decoration: none;
+    margin: 0px 10px ;
+    font-weight: bold;
+}
+
+.introduccion {
+    background: color #eadff0;;
+    text-align: center;
+    color: black;
+    font-size: none;
+    box-shadow: none;
+}
+
+.beneficios {
+    background-color: #e9b0ff;
+    text-align: center;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.cartas {
+    display: flex;
+    justify-content: center;
+    gap: 20px ;
+    flex-wrap: wrap;
+}
+
+.carta1 {
+    text-align: center; 
+    border-radius: 6px;
+    background-color: #eadff0;
+    padding: 30px;
+    width: 240px ;
+}
+
+.t1 {
+    color: #522566;
+    font-size: none;
+}
+
+.p1 {
+    color: black;
+    font-size: none;
+}
+
+.carta2 {
+    text-align: center; 
+    border-radius: 6px;
+    background-color: #eadff0;
+    padding: 30px;
+    width: 240px ;
+}
+
+.t2 {
+    color: #522566;
+    font-size: none;
+}
+
+.p2 {
+    color: black;
+    font-size: none;
+}
+
+.carta3 {
+    text-align: center; 
+    border-radius: 6px;
+    background-color: #eadff0;
+    padding: 30px;
+    width: 240px ;
+}
+
+.t3 {
+    color: #522566;
+    font-size: none;
+}
+
+.p3 {
+    color: black;
+    font-size: none;
+}
+
+.temas {
+    background-color: #c4c2c2;
+    text-align: center;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.cartas22 {
+    display: flex;
+    justify-content: center;
+    gap: 20px ;
+    flex-wrap: wrap;
+    
+}
+
+.cartas11 {
+    background-color: #eadff0;
+    border-radius: 6px;
+    border-left: 6px solid #522566;
+    width: 280px;
+}
+
+.t11 {
+    color: #522566;
+    font-size: none;
+}
+
+.p11{
+    color: black;
+    font-size: none;
+}
+
+.cartas12 {
+    background-color: #eadff0;
+    border-radius: 6px;
+    border-left: 6px solid #522566;
+    width: 280px;
+}
+
+.t12 {
+    color: #522566;
+    font-size: none;
+}
+
+.p12{
+    color: black;
+    font-size: none;
+}
+
+.cartas13 {
+    background-color: #eadff0;
+    border-radius: 6px;
+    border-left: 6px solid #522566;
+    width: 280px;
+}
+
+.t13 {
+    color: #522566;
+    font-size: none;
+}
+
+.p13{
+    color: black;
+    font-size: none;
+}
+
+.empezar {
+    background-color: #522566;
+    text-align: center;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.boton2 {
+   border-radius: 12px;
+    font-weight: bold;
+    padding: 10px 20px;
+    color: #522566;
+    margin-top: 25px ;
+    border: none;
+    cursor: grab;
+    width: 200px ;
+}
+
+.contacto {
+    text-align: center;
+    color: #000000;
+    background-color: #c4c2c2;
+    padding: 30px;
+
+}
+
+.fin {
+    background-color: #000000;
+    padding: 25px;
+    text-align: center;
+    color: #ffffff;
+}
+
+
+
